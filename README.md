@@ -14,9 +14,7 @@ Ejemplo de lo que debería tener el documento `launchSettings.json`
         "ASPNETCORE_HTTP_PORTS": "8080"
       },
       "publishAllPorts": true,
-      "useSSL": true,
-
-      "apiUrl": "{Scheme}://{ServiceHost}:32771"
+      "useSSL": true
     }
   }
 }
