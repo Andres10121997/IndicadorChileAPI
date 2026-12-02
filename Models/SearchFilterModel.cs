@@ -79,9 +79,8 @@ namespace IndicadorChileAPI.Models
             Editable(
                 allowEdit: true
             ),
-            Range(
-                minimum: 1,
-                maximum: 12
+            EnumDataType(
+                enumType: typeof(Enums.monthNameEnum)
             )
         ]
         public Enums.monthNameEnum? Month { get; init; }
